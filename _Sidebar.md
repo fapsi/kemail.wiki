@@ -2,13 +2,12 @@
 * [[Project description |testa]]  
 
 ***
-
 * __Documentation__
  * [[Getting started | testb]]
  * [[Build instructions | testc]]
  * [[Java-Doc | testd]]
 * __Download__
  * [[Latest Release | testa]]
-* __Copyrights__
+* __Copyright__
  * [[KEmail| todo]]
  * [[Binaries| third-party-binaries]]
