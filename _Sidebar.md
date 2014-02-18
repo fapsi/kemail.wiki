@@ -9,5 +9,5 @@
 * __Download__
  * [[Latest Release | testa]]
 * __Copyright__
- * [[KEmail| todo]]
+ * [[KEmail| copyrights-of-kemail]]
  * [[Binaries| copyrights-of-used-third-party-binaries]]
