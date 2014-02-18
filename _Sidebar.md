@@ -3,7 +3,7 @@
 
 ***
 * __Documentation__
- * [[Getting started | testb]]
+ * [[Getting started | getting-started]]
  * [[Build instructions | testc]]
  * [[Java-Doc | testd]]
 * __Download__
