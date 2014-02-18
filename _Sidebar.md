@@ -10,4 +10,4 @@
  * [[Latest Release | testa]]
 * __Copyright__
  * [[KEmail| todo]]
- * [[Binaries| third-party-binaries]]
+ * [[Binaries| copyrights-of-used-third-party-binaries]]
