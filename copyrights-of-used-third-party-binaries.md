@@ -14,6 +14,13 @@ All rights reserved.
 PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
 NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
-### Mobileread Kindlet Kit
+### Kindlet Jailbreak
+> DO WHAT THE FUCK YOU WANT TO PUBLIC LICENSE  
+Version 2, December 2004  
+Copyright (C) 2004 Sam Hocevar <sam@hocevar.net>  
+> Everyone is permitted to copy and distribute verbatim or modified copies of this license document, and changing it is allowed as long as the name is changed.  
+
+> DO WHAT THE FUCK YOU WANT TO PUBLIC LICENSE TERMS AND CONDITIONS FOR COPYING, DISTRIBUTION AND MODIFICATION
+* You just DO WHAT THE FUCK YOU WANT TO.  
 
 ### retroweaver
