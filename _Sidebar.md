@@ -4,7 +4,7 @@
 ***
 * __Documentation__
  * [[Getting started | getting-started]]
- * [[Build instructions | testc]]
+ * [[Build instructions | building-kemail]]
  * [[Java-Doc | testd]]
 * __Download__
  * [[Latest Release | testa]]
