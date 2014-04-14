@@ -6,7 +6,7 @@ If you want to use this kindlet, you have to do the following steps:
 3. Install the [Mobileread-Kindlet-Kit](http://www.mobileread.com/forums/showthread.php?t=233932).  
 4. Get the latest .azw2-compiled file of KEmail.  
 5. Copy it into the documents folder of your kindle (/mnt/us/documents,root-folder of usb-storage).  
-6. Start the kinlet with your kindle over "home"-page.  
+6. Start the kindlet with your kindle over "home"-page.  
 
 ### Usage  
 TODO  
