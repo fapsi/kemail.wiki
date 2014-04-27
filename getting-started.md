@@ -1,5 +1,8 @@
 welcome to this project. For more information about what this is, see [here](description).  
-### [requirements](supported-devices-and-firmwares)  
+### requirements
+List off all currently supported devices:  
+* Kindle Paperwhite 2nd Generation (FW: 5.2.4 - 5.2.4)  
+_If you tested it on a device not listed here, please get in contact with me._  
 ### installation  
 if you want to use this kindlet, you have to do the following steps:   
 1. jailbreak your kindle. (see [howto](http://wiki.mobileread.com/wiki/Kindle_Touch_Hacking#Jailbreak))  
