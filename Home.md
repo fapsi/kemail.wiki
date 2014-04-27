@@ -1,12 +1,12 @@
 ### KEmail
 Kemail is a lightweight email-client for a Kindle-Paperwhite (second generation). Its features are:  
-* 
-* Sending and receiving emails with IMAP-Protocol.
+* Managing different email-storages and its identities.
+* Sending and receiving emails with the IMAP-Protocol graphically.
 * 
 
 todo-list:  
 * OpenPGP-encryption-support for emails
-* 
+* Improve design of graphical user interface
 
 ### background / project story
 
