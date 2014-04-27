@@ -2,7 +2,7 @@ welcome to this project. For more information about what this is, see [here](des
 ### installation  
 if you want to use this kindlet, you have to do the following steps:  
 1. check if your kindle device is supported. Requirements can be found [here](supported-devices-and-firmwares).  
-2. jailbreak your kindle. (See [howto](http://wiki.mobileread.com/wiki/Kindle_Touch_Hacking))  
+2. jailbreak your kindle. (see [howto](http://wiki.mobileread.com/wiki/Kindle_Touch_Hacking))  
 3. install the [mobileread-kindlet-kit](http://www.mobileread.com/forums/showthread.php?t=233932).  
 4. get the latest .azw2-compiled file of KEmail.  
 5. copy it into the documents folder of your kindle (/mnt/us/documents,root-folder of usb-storage).  
