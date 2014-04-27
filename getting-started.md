@@ -6,7 +6,7 @@ list off all currently supported devices:
 _if you tested it on a device-firmware combination not listed here, please get in contact with me and report your experiences._  
 
 ### installation  
-if you want to use this kindlet, you have to do the following steps:   
+if you want to use this kindlet, you have to try the following steps:   
 1. jailbreak your kindle. (see [howto](http://wiki.mobileread.com/wiki/Kindle_Touch_Hacking#Jailbreak))  
 2. install the [mobileread-kindlet-kit](http://www.mobileread.com/forums/showthread.php?t=233932).  
 3. get the latest .azw2-compiled file of KEmail.  
