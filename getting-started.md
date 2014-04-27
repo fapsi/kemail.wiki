@@ -2,6 +2,7 @@ welcome. for more information about this project, see [here](description).
 ### requirements
 list off all currently supported devices:  
 * Kindle Paperwhite 2nd Generation (FW: 5.2.4 - 5.2.4)   
+*  
 
 _if you tested it on a device-firmware combination not listed here, please get in contact with me and report your experiences._  
 
