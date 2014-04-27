@@ -1,6 +1,5 @@
 welcome to this project. For more information about what this is, see [here](description).  
-### requirements
-[See here.](supported-devices-and-firmwares).  
+### [requirements](supported-devices-and-firmwares)  
 ### installation  
 if you want to use this kindlet, you have to do the following steps:   
 1. jailbreak your kindle. (see [howto](http://wiki.mobileread.com/wiki/Kindle_Touch_Hacking#Jailbreak))  
