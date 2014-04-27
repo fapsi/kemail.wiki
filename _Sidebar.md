@@ -1,13 +1,13 @@
 * [[Home | Home]]
-* [[Project description |testa]]  
+* [[Project description | description]]  
 
 ***
 * __Documentation__
  * [[Getting started | getting-started]]
  * [[Build instructions | building-kemail]]
- * [[Java-Doc | testd]]
+ * [[Java-Doc | java-doc]]
 * __Download__
- * [[Latest Release | testa]]
+ * [[Releases | releases]]
 * __Copyright__
  * [[KEmail| copyrights-of-kemail]]
  * [[Binaries| copyrights-of-used-third-party-binaries]]
