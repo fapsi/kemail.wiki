@@ -1,3 +1,3 @@
-*** latest release
+### latest release
 
-*** previous releases
+### previous releases
