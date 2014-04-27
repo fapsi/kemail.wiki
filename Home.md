@@ -10,5 +10,7 @@ todo-list:
 
 ### background / project story
 
+### security advices
+
 ### [getting started](getting-started)
 ### [building kemail](building-kemail)
