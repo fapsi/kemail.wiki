@@ -5,7 +5,9 @@ list off all currently supported devices:
 *  
 
 _if you tested it on a device-firmware combination not listed here, please get in contact with me and report your experiences._   
-**Hints:** _first generation = devices since 2012 until ~2013; second generation = devices since end of 2013;_
+**Hints:**   
+_first generation = devices since 2012 until ~2013;   
+second generation = devices since end of 2013;_
 
 ### installation  
 if you want to use this kindlet, you have to try the following steps:   
