@@ -8,5 +8,7 @@ Todo-List:
 * OpenPGP-encryption-support for emails
 * 
 
+### background / project story
+
 ### [getting started](getting-started)
 ### [building kemail](building-kemail)
