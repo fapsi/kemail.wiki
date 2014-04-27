@@ -5,7 +5,7 @@ Kemail is a lightweight email-client for a Kindle-Paperwhite (second generation)
 * 
 
 todo-list:  
-* OpenPGP-encryption-support for emails
+* OpenPGP-encryption-decryption-support for emails
 * Improve design of graphical user interface
 
 ### background / project story
