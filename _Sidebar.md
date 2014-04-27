@@ -1,5 +1,4 @@
 * [[Home | Home]]
-* [[Project description | description]]  
 
 ***
 * __Documentation__
