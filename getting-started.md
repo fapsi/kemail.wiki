@@ -5,7 +5,7 @@ list off all currently supported devices:
 *  
 
 **Hints:**   
-* _if you tested it on a device-firmware combination not listed here, please get in contact with me and report your experiences._   
+_if you tested it on a device-firmware combination not listed here, please get in contact with me and report your experiences._   
 * _first generation = devices since 2012 until ~2013;_   
 * _second generation = devices since end of 2013;_  
 
