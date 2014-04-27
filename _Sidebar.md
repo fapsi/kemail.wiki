@@ -4,7 +4,7 @@
 ***
 * __Documentation__
  * [[Getting started | getting-started]]
- * [[Build instructions | building-kemail]]
+ * [[Build-instructions | building-kemail]]
  * [[Java-Doc | java-doc]]
 * __Download__
  * [[Releases | releases]]
