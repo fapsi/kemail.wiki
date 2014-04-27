@@ -1,4 +1,12 @@
 ### KEmail
-a customized kindlet to view e-mails on your kindle-device. [read more](project-description)
-### [first steps](getting-started)
-### [developer stuff](building-kemail)
+Kemail is a lightweight email-client for a Kindle-Paperwhite (second generation). Its features are:  
+* 
+* Sending and receiving emails with IMAP-Protocol.
+* 
+
+Todo-List:  
+* OpenPGP-encryption-support for emails
+* 
+
+### [getting started](getting-started)
+### [building kemail](building-kemail)
