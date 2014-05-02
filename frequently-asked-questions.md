@@ -1,6 +1,6 @@
 **_What exactly is the java mail api?_**  
 **_What is mstor?_**  
-> Mstor is a JavaMail provider for persistent email storage. Currently mstor provides support for the following persistent storage:  
+> [Mstor](http://mstor.sourceforge.net/) is a JavaMail provider for persistent email storage. Currently mstor provides support for the following persistent storage:  
 * mbox - through the use of the Java New I/O API, mstor aims to provide a scalable email storage solution that can support large mailboxes.  
 
 **_Why do you exactly use those outdated versions of the java mail api and mstor?_**  
