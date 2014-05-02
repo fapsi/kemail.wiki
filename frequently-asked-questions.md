@@ -9,6 +9,6 @@
 **_Why do you use retroweaver? What is it?_**  
 
 **_Where can I ask a question?_**  
-[here]()  
+> [here]()  
 **_Where can I report a bug?_**  
-[here](https://github.com/fapsi/kemail/issues)
+> [here](https://github.com/fapsi/kemail/issues)
