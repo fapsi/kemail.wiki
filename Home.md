@@ -12,8 +12,8 @@ todo-list:
 Currently there weren't any email clients for the kindle from which I heared. So I decided to write one on my own, mainly inspired by the many enhancements deployed by the [mobileread-community](http://www.mobileread.com/forums/forumdisplay.php?f=150). Since the kindle only supports an outdated sub-language of JAVA 1.4 the task was more complicated than I thought previously. 
 ### credits
 [MobileRead-community](http://www.mobileread.com/forums/forumdisplay.php?f=150), especially:  
-Yifanlu, Yossarian17, Niluje and everyone else involved in the jailbreak for 5.0.x - ?.?.? firmware.  
-Ixtab - For the kindlet jailbreak (contained in the [Mobileread Kindle Kit](http://www.mobileread.com/forums/showthread.php?t=233932),source available at [GIT-repository](https://bitbucket.org/ixtab/kindletjailbreak)) and for the CollectionManager([Project-home](http://www.mobileread.com/forums/showthread.php?t=186305),[GIT-repository](https://bitbucket.org/ixtab/ktcollectionsmgr))  
+* Yifanlu, Yossarian17, Niluje and everyone else involved in the jailbreak for 5.0.x - ?.?.? firmware.  
+* Ixtab - _For the kindlet jailbreak (contained in the [Mobileread Kindle Kit](http://www.mobileread.com/forums/showthread.php?t=233932),source available at [GIT-repository](https://bitbucket.org/ixtab/kindletjailbreak)) and for the CollectionManager([Project-home](http://www.mobileread.com/forums/showthread.php?t=186305),[GIT-repository](https://bitbucket.org/ixtab/ktcollectionsmgr)), where my GUI stoles some pieces of code_  
 Twobob Ixtab Stepk Niluje - for [KUAL](http://www.mobileread.com/forums/showthread.php?t=203326).   
 And finally Queen for the [musical support](http://www.youtube.com/watch?v=1pm4fQRl72k).
 
