@@ -17,6 +17,7 @@ Ixtab - For the kindlet jailbreak (contained in the [Mobileread Kindle Kit](http
 Twobob Ixtab Stepk Niluje - for [KUAL](http://www.mobileread.com/forums/showthread.php?t=203326).   
 
 ### security advices
+Note that this implementation uses a lot of binary-code from which I can't guarantee that it is save. 
 
 ### [getting started](getting-started)
 ### [building kemail](building-kemail)
