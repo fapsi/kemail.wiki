@@ -9,7 +9,7 @@ todo-list:
 * Improve design of graphical user interface
 
 ### background / project story
-Currently there weren't any email clients for the kindle from which I heared. So I decided to write one on my own, mainly inspired by the many enhancements deployed by the [mobileread-community](http://www.mobileread.com/forums/forumdisplay.php?f=150). Since the kindle only supports a sub-language of java 1.4 the task was more complicated than I thought previously. 
+Currently there weren't any email clients for the kindle from which I heared. So I decided to write one on my own, mainly inspired by the many enhancements deployed by the [mobileread-community](http://www.mobileread.com/forums/forumdisplay.php?f=150). Since the kindle only supports an outdated sub-language of java 1.4 the task was more complicated than I thought previously. 
 ### credits
 [MobileRead community](http://www.mobileread.com/forums/forumdisplay.php?f=150), especially:  
 Yifanlu, Yossarian17, Niluje and everyone else involved in the jailbreak for 5.0.x - 5.4.2 firmware.  
@@ -17,7 +17,8 @@ Ixtab - For the kindlet jailbreak (contained in the [Mobileread Kindle Kit](http
 Twobob Ixtab Stepk Niluje - for [KUAL](http://www.mobileread.com/forums/showthread.php?t=203326).   
 
 ### security advices
-Note that this implementation uses a lot of binary-code from which I can't guarantee that it is save. 
+Note that this implementation uses a lot of binary-code from which I can't guarantee that it is save, because I havn't checked it personally. Also the amazon's framework, from which the application is started, isn't completly trustworthy.  
+
 
 ### [getting started](getting-started)
 ### [building kemail](building-kemail)
