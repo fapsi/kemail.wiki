@@ -15,6 +15,7 @@ Currently there weren't any email clients for the kindle from which I heared. So
 * Yifanlu, Yossarian17, Niluje and everyone else involved in the jailbreak for 5.0.x - ?.?.? firmware.  
 * Ixtab - _For the kindlet jailbreak (contained in the [Mobileread Kindle Kit](http://www.mobileread.com/forums/showthread.php?t=233932),source available at [GIT-repository](https://bitbucket.org/ixtab/kindletjailbreak)) and for the CollectionManager([Project-home](http://www.mobileread.com/forums/showthread.php?t=186305),[GIT-repository](https://bitbucket.org/ixtab/ktcollectionsmgr)), where my GUI stoles some pieces of code_  
 *Twobob Ixtab Stepk Niluje - _for the Kindle unified application launcher ([Project-Home](http://www.mobileread.com/forums/showthread.php?t=203326),[GIT-repository](https://bitbucket.org/ixtab/kindlelauncher/src))_   
+
 And finally:
 * Queen - _for the [musical support](http://www.youtube.com/watch?v=1pm4fQRl72k)_
 
