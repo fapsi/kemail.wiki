@@ -10,5 +10,6 @@
 
 **_Where can I ask a question?_**  
 > [here]()  
+
 **_Where can I report a bug?_**  
-> [here](https://github.com/fapsi/kemail/issues)
+> [here](https://github.com/fapsi/kemail/issues)  
