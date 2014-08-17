@@ -1,4 +1,4 @@
-welcome. for more information about this project, see [here](Home).  
+[back to project-description](Home).  
 ### requirements
 list off all currently supported devices:  
 * Kindle Paperwhite (_second generation_) (FW: 5.2.4 - 5.2.4)   
