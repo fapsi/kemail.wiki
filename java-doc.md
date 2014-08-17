@@ -1,1 +1,1 @@
-puplished after first stable release
+**Note:** _Published after first stable release._
