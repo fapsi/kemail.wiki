@@ -3,7 +3,7 @@
 the project can be builded most easily with the following programs/tools:  
 * git
 * maven
-* eclipse  
+* eclipse  (optional, mainly for developement)
 
 **note:** _I recommend a linux operating system (examples: [Arch-Linux](https://www.archlinux.de/),[Debian-Linux](https://www.debian.org/)). MacOS and/or windows complicate the build-process._
 ### checkout project
