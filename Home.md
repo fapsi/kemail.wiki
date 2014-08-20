@@ -12,7 +12,7 @@ Todo-list:
 Currently there weren't any email clients for the kindle from which I heared. So I decided to write one on my own, mainly inspired by the many enhancements deployed by the [mobileread-community](http://www.mobileread.com/forums/forumdisplay.php?f=150). Since the kindle only supports an outdated sub-language of JAVA 1.4 the task was more complicated than I previously thought. 
 ### Credits
 [MobileRead-community](http://www.mobileread.com/forums/forumdisplay.php?f=150), especially:  
-* Yifanlu, Yossarian17, Niluje and everyone else involved in the jailbreak for 5.0.x - ?.?.? firmware.  
+* Yifanlu, Yossarian17, Niluje and everyone else involved in the jailbreak for 5.0.x - 5.4.4.2 firmware.  
 * Ixtab - _for the kindlet jailbreak (contained in the [Mobileread Kindle Kit](http://www.mobileread.com/forums/showthread.php?t=233932),source available at [GIT-repository](https://bitbucket.org/ixtab/kindletjailbreak)) and for the CollectionManager([Project-home](http://www.mobileread.com/forums/showthread.php?t=186305),[GIT-repository](https://bitbucket.org/ixtab/ktcollectionsmgr)), where my GUI stole some pieces of code_   
 * Twobob,Ixtab,Stepk,Niluje - _for the Kindle unified application launcher ([Project-Home](http://www.mobileread.com/forums/showthread.php?t=203326),[GIT-repository](https://bitbucket.org/ixtab/kindlelauncher/src))_   
 
