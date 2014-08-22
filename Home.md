@@ -17,7 +17,7 @@ Currently there weren't any email clients for the kindle from which I heared. So
 * Twobob,Ixtab,Stepk,Niluje - _for the Kindle unified application launcher ([Project-Home](http://www.mobileread.com/forums/showthread.php?t=203326),[GIT-repository](https://bitbucket.org/ixtab/kindlelauncher/src))_   
 
 And finally:
-* Queen - _for the [musical support](http://www.youtube.com/watch?v=1pm4fQRl72k)_
+* Queen - _for the [musical support](https://www.youtube.com/watch?v=HgzGwKwLmgM&html5=1)_
 
 ### Security advices
 Note that this implementation uses a lot of binary-code from which I can't guarantee that it is "save", because I haven't checked everything for leaks or bugs. Additionally, the amazon's framework, from which the application is launched, isn't really trustworthy.  
