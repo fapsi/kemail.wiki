@@ -1,4 +1,4 @@
-Copyright (C) 2014 Fapsi  
+Copyright (C) 2014-2015 Fapsi  
 > **DO WHAT THE FUCK YOU WANT TO PUBLIC LICENSE**  
 _Version 2, December 2004_  
 > Everyone is permitted to copy and distribute verbatim or modified copies of this license document, and hanging it is allowed as long as the name is changed.  
