@@ -15,7 +15,7 @@ If you want to use this kindlet, you have to follow these steps:
 1. Jailbreak your kindle. (see [howto](http://wiki.mobileread.com/wiki/Kindle_Touch_Hacking#Jailbreak))  
 2. Install the [mobileread-kindlet-kit](http://www.mobileread.com/forums/showthread.php?t=233932).  
 3. Get the latest .azw2-compiled file of KEmail [here](https://github.com/fapsi/kemail/releases).  
-4. Copy the file into the documents folder of your kindle (absolute path: **/mnt/us/documents**, _the root-folder of usb-storage_).  
+4. Copy the file into the documents folder of your kindle (absolute path: **/mnt/us/documents**, _the documents-folder when your kindle is plugged in_).  
 
 ### Usage  
 start the kindlet with your kindle by invoking it on the device-home-page.  
