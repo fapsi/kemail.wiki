@@ -1,12 +1,10 @@
 ### KEmail
-Kemail is a lightweight email-client optimized for a Kindle-Paperwhite II (second generation). Its features are:  
-* Managing different email-storages and its identities.
-* Sending and receiving emails with the IMAP-Protocol graphically.
-* Viewing emails locally after synchronization over internet.
+Kemail is a lightweight email-client optimized for a Kindle-Paperwhite II running as a kindlet. Core features are:  
+* Managing different email-storages and their identities. 
+* Sending and receiving emails with the IMAP-Protocol graphically. 
+* Reading emails locally after synchronization via imap-folder.
 
-Todo-list:  
-* OpenPGP-encryption-decryption-support for emails
-* Improve design of graphical user interface
+(Todo-list)[todo_list]  
 
 ### Background / Project story
 Currently there weren't any email clients for the kindle from which I heared. So I decided to write one on my own, mainly inspired by the many enhancements deployed by the [mobileread-community](http://www.mobileread.com/forums/forumdisplay.php?f=150). Since the kindle only supports an outdated sub-language of JAVA 1.4 the task was more complicated than I previously thought. 
